@@ -27,6 +27,7 @@ Tools: Any Java IDE or command-line compiler (javac, java)
 Clone this repository:
 
 git clone https://github.com/Franklin-Thuku/-Java-Banking-Program.git
+
 cd Banking-Program
 
 
@@ -76,6 +77,7 @@ Add authentication (PIN/password)
 👨‍💻 Author
 
 FRANKLIN THUKU
+
 📧 brookthuku@gmail.com
 
 💻 github.com/Franklin-Thuku
